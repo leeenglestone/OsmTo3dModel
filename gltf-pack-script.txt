@@ -1,0 +1,3 @@
+npm i gltfpack -g
+
+gltfpack -i city.glb -o city-optimised.glb
